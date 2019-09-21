@@ -1,0 +1,18 @@
+- jaconv (character conversion) library  
+Copyright (C) 2014, Yukino Ikegami.  
+Released under the MIT license  
+https://raw.githubusercontent.com/ikegami-yukino/jaconv/master/LICENSE
+
+- janome (morphological analysis engine) library      
+Copyright (C) 2015, Tomoko Uchida. All Rights Reserved.  
+This software includes the work that is distributed in the [Apache License 2.0](https://raw.githubusercontent.com/mocobeta/janome/master/LICENSE.txt).
+
+- pyinstaller
+Copyright 2005–2019, PyInstaller Development Team.  
+Distributed under the GPL license
+https://raw.githubusercontent.com/pyinstaller/pyinstaller/develop/COPYING.txt
+
+
+- Narito Blog  
+[Text with line numbers in Tkinter](https://torina.top/detail/412/)  
+Copyright Narito Takizawa All Rights Reserved.

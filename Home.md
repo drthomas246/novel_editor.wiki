@@ -8,3 +8,4 @@
 - By managing characters, occupations, places, events, and novels separately, the novels can be easily applied.
 - You can easily enter the list registered to the character with the TAB key.
 - You can add ruby to the kanji part of the selected string with Ctrl + R.
+- You can open the user page to become a novelist with Ctrl + U.

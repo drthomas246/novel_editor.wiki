@@ -16,7 +16,7 @@
 | Ctrl + Shift + Z | REDO |
 | Tab | List of names |
 
--When the Tab key is pressed (Character input screen)
+- When the Tab key is pressed (Character input screen)
 
 | Command | Processing contents |
 :-: |:-:

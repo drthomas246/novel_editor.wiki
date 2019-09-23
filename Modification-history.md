@@ -1,4 +1,4 @@
-- Version 0.0.3  
+- Version 0.0.3b  
 Add search
 - Version 0.0.2b  
 Open the user page to become a novelist

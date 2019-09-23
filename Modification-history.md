@@ -1,0 +1,6 @@
+- Version 0.0.3  
+Add search
+- Version 0.0.2b  
+Open the user page to become a novelist
+- Version 0.0.1b  
+First edition issued

@@ -1,3 +1,5 @@
+- Version 0.0.4b  
+Added name syntax highlighting
 - Version 0.0.3b  
 Add search
 - Version 0.0.2b  

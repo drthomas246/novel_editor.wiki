@@ -15,4 +15,6 @@ https://raw.githubusercontent.com/pyinstaller/pyinstaller/develop/COPYING.txt
 
 - Narito Blog  
 [Text with line numbers in Tkinter](https://torina.top/detail/412/)  
+[Search box in Tkinter] (https://torina.top/detail/407/)  
+[Highlight Python code with Tkinter] (https://torina.top/detail/415/)  
 Copyright Narito Takizawa All Rights Reserved.

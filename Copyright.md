@@ -1,5 +1,5 @@
 - File names: novel_editor.py, novel_editor.exe
-- Version: 0.0.2b1
+- Version: 0.0.4b
 - Author: Yamahara Yoshihiro
 - Copyright year: 2019
 - HP: https://www.hobofoto.net/

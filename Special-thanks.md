@@ -12,6 +12,9 @@ Copyright 2005–2019, PyInstaller Development Team.
 Distributed under the GPL license
 https://raw.githubusercontent.com/pyinstaller/pyinstaller/develop/COPYING.txt
 
+- Coveragepy  
+Copyright(C) 2009–2019, Ned Batchelder.  
+This software includes the work that is distributed in the [Apache License 2.0](https://raw.githubusercontent.com/nedbat/coveragepy/v4.5.x/LICENSE.txt).
 
 - Narito Blog  
 [Text with line numbers in Tkinter](https://torina.top/detail/412/)  

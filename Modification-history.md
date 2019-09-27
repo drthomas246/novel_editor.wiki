@@ -1,3 +1,5 @@
+- Version 0.0.5b  
+Add termination process
 - Version 0.0.4b  
 Added name syntax highlighting
 - Version 0.0.3b  

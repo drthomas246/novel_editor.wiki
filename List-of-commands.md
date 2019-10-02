@@ -6,6 +6,7 @@
 | Ctrl + W | Save As |
 | Ctrl + S | Overwrite |
 | Ctrl + Shift + C | Display character count and line count dialog |
+| Ctrl + Shift + F | Change font size |
 | Ctrl + R | Shake ruby on selected string |
 | Ctrl + U | Open user page to become a novelist |
 | Ctrl + X | Cut |

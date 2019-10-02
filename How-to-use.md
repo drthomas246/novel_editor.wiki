@@ -7,6 +7,5 @@ $ pip install 'jaconv==0.2.4'
 $ pip install 'Janome==0.3.9'
 ```
 - If you have not installed it, enter the following code in the terminal editor and install it.
-- Other than the above libraries, standard libraries are used, so if you install the above, you should be able to run it.
-The one compiled for Windows is in Releases (for 64bit). Double-click to start.  
-To delete, delete novel_editor.exe. The registry is not dirty.
+- The one compiled for Windows is in Releases (for 64bit). Double-click to start.  
+Delete the novel_editor folder. The registry is not dirty.

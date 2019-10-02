@@ -1,3 +1,9 @@
+- Version 0.0.6b1  
+Import image file
+- Version 0.0.6b  
+Added font size change
+- Version 0.0.5b1  
+Change line number handling
 - Version 0.0.5b  
 Add termination process
 - Version 0.0.4b  

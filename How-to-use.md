@@ -6,6 +6,7 @@
 $ pip install 'jaconv==0.2.4'
 $ pip install 'Janome==0.3.9'
 ```
+- There is a novel_editor.py file in the source folder. This is the executable file.
 - If you have not installed it, enter the following code in the terminal editor and install it.
 - The one compiled for Windows is in Releases (for 64bit). Double-click to start.  
 Delete the novel_editor folder. The registry is not dirty.

@@ -7,7 +7,7 @@ https://raw.githubusercontent.com/ikegami-yukino/jaconv/master/LICENSE
 Copyright (C) 2015, Tomoko Uchida. All Rights Reserved.  
 This software includes the work that is distributed in the [Apache License 2.0](https://raw.githubusercontent.com/mocobeta/janome/master/LICENSE.txt).
 
-- pyinstaller
+- pyinstaller  
 Copyright 2005–2019, PyInstaller Development Team.  
 Distributed under the GPL license
 https://raw.githubusercontent.com/pyinstaller/pyinstaller/develop/COPYING.txt

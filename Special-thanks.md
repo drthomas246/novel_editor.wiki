@@ -16,6 +16,7 @@ https://raw.githubusercontent.com/pyinstaller/pyinstaller/develop/COPYING.txt
 Copyright(C) 2009–2019, Ned Batchelder.  
 This software includes the work that is distributed in the [Apache License 2.0](https://raw.githubusercontent.com/nedbat/coveragepy/v4.5.x/LICENSE.txt).
 
+### References
 - Narito Blog  
 [Text with line numbers in Tkinter](https://torina.top/detail/412/)  
 [Search box in Tkinter](https://torina.top/detail/407/)  

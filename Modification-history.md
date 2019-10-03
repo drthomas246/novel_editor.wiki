@@ -1,3 +1,5 @@
+- Version 0.0.7b
+Add new
 - Version 0.0.6b1  
 Import image file
 - Version 0.0.6b  

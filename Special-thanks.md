@@ -25,7 +25,7 @@ Copyright Narito Takizawa All Rights Reserved.
 
 ### Font used
 - Math font ver1.3  
-Copyright (C) 2016-2019 [Kiyu Maya Garden] (http://sapphire.hacca.jp/font/fontabout.html)
+Copyright (C) 2016-2019 [Kiyu Maya Garden](http://sapphire.hacca.jp/font/fontabout.html)
 
 - Aidi Popupmaru  
-Copyright (C) 2017 [Masaru Inoue] (http://idfont.jp/infos_mb.htm) All Rights Reserved.
+Copyright (C) 2017 [Masaru Inoue](http://idfont.jp/infos_mb.htm) All Rights Reserved.

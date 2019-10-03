@@ -21,3 +21,10 @@ This software includes the work that is distributed in the [Apache License 2.0](
 [Search box in Tkinter](https://torina.top/detail/407/)  
 [Highlight Python code with Tkinter](https://torina.top/detail/415/)  
 Copyright Narito Takizawa All Rights Reserved.
+
+### Font used
+- Math font ver1.3  
+Copyright (C) 2016-2019 [Kiyu Maya Garden] (http://sapphire.hacca.jp/font/fontabout.html)
+
+- Aidi Popupmaru  
+Copyright (C) 2017 [Masaru Inoue] (http://idfont.jp/infos_mb.htm) All Rights Reserved.

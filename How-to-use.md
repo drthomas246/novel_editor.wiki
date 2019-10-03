@@ -1,4 +1,5 @@
 - The development environment uses Windows 10 python Version 3.7.4 64bit version.
+- I confirmed that it can also be started on Ubuntu 19.04.
 - I think that it can be executed in other environments if the python version matches, but since it has not been confirmed, please do it at your own risk.
 - It uses jaconv (character conversion) library and janome (morphological analysis engine) library.
 - If you have not installed it, enter the following code in the terminal editor and install it.

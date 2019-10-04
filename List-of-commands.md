@@ -2,6 +2,7 @@
 
 | Command | Processing contents |
 :-: |:-:
+| Ctrl + N | New |
 | Ctrl + E | Open file |
 | Ctrl + W | Save As |
 | Ctrl + S | Overwrite |

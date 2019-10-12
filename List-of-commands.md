@@ -18,6 +18,8 @@
 | Ctrl + Z | UNDO |
 | Ctrl + Shift + Z | REDO |
 | Tab | List of names |
+| Ctrl+H | ヘルプを表示する |
+
 
 - When the Tab key is pressed (Character input screen)
 
@@ -34,3 +36,4 @@
 :-: |:-:
 | Select a large item of character, occupation, place, event, or novel and right-click | Display sub-item creation dialog |
 | Select a small item and right-click | Display small item deletion dialog |
+| Ctrl + G | Rename file |

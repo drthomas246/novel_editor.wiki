@@ -18,7 +18,7 @@
 | Ctrl + Z | UNDO |
 | Ctrl + Shift + Z | REDO |
 | Tab | List of names |
-| Ctrl+H | ヘルプを表示する |
+| Ctrl + H | Get help |
 
 
 - When the Tab key is pressed (Character input screen)

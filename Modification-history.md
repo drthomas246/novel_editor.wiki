@@ -1,3 +1,11 @@
+- Version 0.1.1b1  
+Review source
+- Version 0.1.1b  
+Added rename file
+- Version 0.1.0b  
+Version adjustment
+- Version 0.0.7b2  
+Repair critical preservation defects
 - Version 0.0.7b1  
 Listen to any changes when creating a new
 - Version 0.0.7b  

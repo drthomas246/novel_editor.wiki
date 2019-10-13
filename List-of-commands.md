@@ -1,4 +1,4 @@
-## Normal (Character input screen)
+### Normal (Character input screen)
 
 | Command | Processing contents |
 :-: |:-:
@@ -21,7 +21,7 @@
 | Ctrl + H | Get help |
 
 
-## When the Tab key is pressed (Character input screen)
+### When the Tab key is pressed (Character input screen)
 
 | Command | Processing contents |
 :-: |:-:
@@ -30,7 +30,7 @@
 | ↑ ↓ key | Select list |
 | Enter | Determine list |
 
-## Normal (List screen)
+### Normal (List screen)
 
 | Command | Processing contents |
 :-: |:-:

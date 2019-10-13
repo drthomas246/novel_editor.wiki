@@ -1,3 +1,7 @@
+- Version 0.1.2b1  
+Can count several sheets of manuscript paper
+- Version 0.1.2b  
+Insert title
 - Version 0.1.1b1  
 Review source
 - Version 0.1.1b  

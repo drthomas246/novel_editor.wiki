@@ -1,3 +1,5 @@
+- Version 0.1.2b2  
+Display version information
 - Version 0.1.2b1  
 Can count several sheets of manuscript paper
 - Version 0.1.2b  

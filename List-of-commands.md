@@ -19,7 +19,7 @@
 | Ctrl + Shift + Z | REDO |
 | Tab | List of names |
 | Ctrl + H | Get help |
-
+| Ctrl + Shift + V | Version Information |
 
 ### When the Tab key is pressed (Character input screen)
 

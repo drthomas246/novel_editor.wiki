@@ -11,3 +11,6 @@ $ pip install 'Janome==0.3.9'
 - Other than the above libraries, standard libraries are used, so if you install the above, you should be able to run it.
 - The one compiled for Windows is in Releases (for 64bit). Double-click to start.  
 Delete the novel_editor folder. The registry is not dirty.
+- The save file save format has changed since ver0.2.0b. Opening a file so far will destroy the worst save file itself.  
+If you use ver0.2.0b or later for the first time, please use it after converting the file save format with change.exe in Releases.  
+Once changed, it can be saved without using change.exe.

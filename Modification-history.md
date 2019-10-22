@@ -1,3 +1,10 @@
+- Version 0.2.1b  
+Compatible with each OS
+- Version 0.2.0b1  
+Minor changes, compatible with PEP8
+- Version 0.2.0b  
+Change file format. Enhanced character column  
+Incompatible with previous files.
 - Version 0.1.2b2  
 Display version information
 - Version 0.1.2b1  

@@ -7,6 +7,15 @@ https://raw.githubusercontent.com/ikegami-yukino/jaconv/master/LICENSE
 Copyright (C) 2015, Tomoko Uchida. All Rights Reserved.  
 This software includes the work that is distributed in the [Apache License 2.0](https://raw.githubusercontent.com/mocobeta/janome/master/LICENSE.txt).
 
+- pyttsx3 (speech synthesis) library  
+Copyright (C) 2007 Free Software Foundation, Inc.  
+This software is distributed under the terms of the GNU GPL3.
+
+- Wikipedia-API (wikipedia search) library  
+Copyright (c) 2017 Martin Majlis  
+Released under the MIT license  
+https://raw.githubusercontent.com/martin-majlis/Wikipedia-API/master/LICENSE
+
 - pyinstaller  
 Copyright 2005–2019, PyInstaller Development Team.  
 Distributed under the GPL license

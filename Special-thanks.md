@@ -9,7 +9,7 @@ This software includes the work that is distributed in the [Apache License 2.0](
 
 - pyttsx3 (speech synthesis) library  
 Copyright (C) 2007 Free Software Foundation, Inc.  
-This software is distributed under the terms of the GNU GPL3.
+This software is distributed under the terms of the [GNU GPL3](https://raw.githubusercontent.com/nateshmbhat/pyttsx3/master/LICENSE).
 
 - Wikipedia-API (wikipedia search) library  
 Copyright (c) 2017 Martin Majlis  

@@ -38,3 +38,8 @@ Copyright (C) 2016-2019 [Kiyu Maya Garden](http://sapphire.hacca.jp/font/fontabo
 
 - Aidi Popupmaru  
 Copyright (C) 2017 [Masaru Inoue](http://idfont.jp/infos_mb.htm) All Rights Reserved.
+
+### Use icon
+- accessories text editor  
+Copyright (C) BlueMalboro  
+Creative Commons ([Attribution-Noncommercial-No Derivative Works 3.0 Unported](https://creativecommons.org/licenses/by-nc-nd/3.0/))

@@ -1,3 +1,15 @@
+- Version 0.2.4b1  
+Change semantic search of words from goo to wikipedia
+- Version 0.2.4b  
+Improved text-to-speech processing
+- Version 0.2.3b2  
+Minor changes
+- Version 0.2.3b1  
+Improve word semantic search
+- Version 0.2.3b  
+Add a caricature feature
+- Version 0.2.2b  
+Added text-to-speech reading function
 - Version 0.2.1b  
 Compatible with each OS
 - Version 0.2.0b1  

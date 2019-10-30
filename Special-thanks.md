@@ -18,7 +18,7 @@ https://raw.githubusercontent.com/martin-majlis/Wikipedia-API/master/LICENSE
 
 - Pillow(image processing) library  
 Copyright © 2010-2019 by Alex Clark and contributors  
-Released under the PIL licens
+Released under the PIL licens  
 https://raw.githubusercontent.com/python-pillow/Pillow/master/LICENSE
 
 - pyinstaller  

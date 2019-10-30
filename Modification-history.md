@@ -1,3 +1,5 @@
+- Version 0.2.4b2  
+Change caricature image processing
 - Version 0.2.4b1  
 Change semantic search of words from goo to wikipedia
 - Version 0.2.4b  

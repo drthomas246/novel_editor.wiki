@@ -4,3 +4,4 @@
    * [[Modification history]]
    * [[Other]]
    * [[Special thanks]]
+* [[Copyright]]

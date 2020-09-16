@@ -1,3 +1,5 @@
 * [[home]]
    * [[how to use]]
    * [[List of commands]]
+   * [[Modification history]]
+   * [[other]]

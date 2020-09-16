@@ -1,1 +1,2 @@
-[[home]]
+* [[home]]
+ * [[how to use]]

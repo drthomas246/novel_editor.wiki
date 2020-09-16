@@ -1,7 +1,7 @@
 - File names: novel_editor.py, novel_editor.exe
-- Version: 0.2.4b2
+- Version: 0.4.2b
 - Author: Yamahara Yoshihiro
-- Copyright year: 2019
+- Copyright year: 2019-2020
 - HP: https://www.hobofoto.net/
 - E-mail: yoshihiro@yamahara.email
 - License: [MIT License](https://raw.githubusercontent.com/drthomas246/novel_editor/master/LICENSE)

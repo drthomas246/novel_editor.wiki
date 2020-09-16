@@ -1,4 +1,4 @@
-* [[home]]
+* [[Home]]
    * [[How to use]]
    * [[List of commands]]
    * [[Modification history]]

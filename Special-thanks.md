@@ -17,7 +17,7 @@ Released under the MIT license
 https://raw.githubusercontent.com/martin-majlis/Wikipedia-API/master/LICENSE
 
 - Pillow (image processing) library  
-Copyright © 2010-2019 by Alex Clark and contributors  
+Copyright © 2010-2020 by Alex Clark and contributors  
 Released under the PIL licens  
 https://raw.githubusercontent.com/python-pillow/Pillow/master/LICENSE
 
@@ -27,7 +27,7 @@ Distributed under the GPL license
 https://raw.githubusercontent.com/pyinstaller/pyinstaller/develop/COPYING.txt
 
 - Coveragepy  
-Copyright(C) 2009–2019, Ned Batchelder.  
+Copyright(C) 2009–2020, Ned Batchelder.  
 This software includes the work that is distributed in the [Apache License 2.0](https://raw.githubusercontent.com/nedbat/coveragepy/v4.5.x/LICENSE.txt).
 
 ### References

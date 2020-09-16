@@ -1,3 +1,17 @@
+- Version 0.4.2b  
+Add side-scrolling to image
+- Version 0.4.1b  
+Change the drawing method of version information
+- Version 0.4.0b2  
+Allow image to be vertically scrolled with mouse
+- Version 0.4.0b  
+Allows you to import GIF files
+- Version 0.3.0b2  
+Review morphological analysis for highlighting
+- Version 0.3.0b1  
+Yahoo! Changed how to connect to the developer network
+- Version 0.3.0b  
+You will be able to proofread (Required: Yahoo Developer Network Client ID)
 - Version 0.2.4b2  
 Change caricature image processing
 - Version 0.2.4b1  

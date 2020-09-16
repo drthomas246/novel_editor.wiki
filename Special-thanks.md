@@ -25,7 +25,7 @@ Pillow is the friendly PIL fork. It is
 Released under the PIL licens  
 https://raw.githubusercontent.com/python-pillow/Pillow/master/LICENSE
 
-- Yahoo! proofreading support
+- Yahoo! proofreading support  
 Web Services by Yahoo! JAPAN （[https://developer.yahoo.co.jp/about](https://developer.yahoo.co.jp/about)）
 
 - pyinstaller  

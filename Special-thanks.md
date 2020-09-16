@@ -23,7 +23,7 @@ https://raw.githubusercontent.com/python-pillow/Pillow/master/LICENSE
 
 - pyinstaller  
 Copyright (c) 2010-2020, PyInstaller Development Team  
-Copyright 2005–2019, PyInstaller Development Team.  
+Copyright 2005–2019, Giovanni Bajo   
 Distributed under the GPL license
 https://raw.githubusercontent.com/pyinstaller/pyinstaller/develop/COPYING.txt
 

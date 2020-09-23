@@ -38,3 +38,10 @@
 | Select a large item of character, occupation, place, event, or novel and right-click | Display sub-item creation dialog |
 | Select a small item and right-click | Display small item deletion dialog |
 | Ctrl + G | Rename file |
+
+### Normal (image screen)
+
+| Command | Processing contents |
+:-: |:-:
+| Scroll | Move image up and down |
+| Ctrl + Scroll | Image scaling |

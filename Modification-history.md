@@ -1,3 +1,9 @@
+- Version 0.5.0b  
+Enable ascending search
+- Version 0.4.3b2  
+Allows you to save image scaling
+- Version 0.4.3b  
+Allow image scaling
 - Version 0.4.2b  
 Add side-scrolling to image
 - Version 0.4.1b  

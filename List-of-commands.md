@@ -16,6 +16,7 @@
 | Ctrl + V | Paste |
 | Ctrl + A | Select All |
 | Ctrl + F | Search |
+| Ctrl + L | Replace |
 | Ctrl + Z | UNDO |
 | Ctrl + Shift + Z | REDO |
 | Tab | List of names |

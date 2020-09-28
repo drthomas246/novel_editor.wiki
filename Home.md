@@ -1,14 +1,14 @@
 # novel_editor
 [![Build Status](https://travis-ci.org/drthomas246/novel_editor.svg?branch=master)](https://travis-ci.org/drthomas246/novel_editor)
 [![coverage](https://img.shields.io/badge/coverage-90-brightgreen)](https://www.hobofoto.net/htmlcov/index.html)
-[![ランゲージ](https://img.shields.io/badge/python-3.7.4-orange)](https://www.python.org/)
-[![ソースコードサイズ](https://img.shields.io/github/languages/code-size/drthomas246/novel_editor)](https://github.com/drthomas246/novel_editor/blob/master/source/novel_editor.py)
-[![ライセンス](https://img.shields.io/badge/license-MIT-green)](https://raw.githubusercontent.com/drthomas246/novel_editor/master/LICENSE)
+[![language](https://img.shields.io/badge/python-3.7.4-orange)](https://www.python.org/)
+[![Source code size](https://img.shields.io/github/languages/code-size/drthomas246/novel_editor)](https://github.com/drthomas246/novel_editor/blob/master/source/novel_editor.py)
+[![LICENSE](https://img.shields.io/github/license/drthomas246/novel_editor)](https://github.com/drthomas246/novel_editor/blob/master/LICENSE.md)
 [![PEP8](https://img.shields.io/badge/PEP8-Correspondence-green)](https://pep8-ja.readthedocs.io/ja/latest/)
-[![リリース](https://img.shields.io/github/v/release/drthomas246/novel_editor?include_prereleases)](https://github.com/drthomas246/novel_editor/releases)  
-![ドキュメント](https://img.shields.io/badge/document-ja-green)
-![コミットメッセージ](https://img.shields.io/badge/Commit_message-ja-green)
-![コードコメント](https://img.shields.io/badge/code_comment-ja-green)
+[![release](https://img.shields.io/github/v/release/drthomas246/novel_editor?include_prereleases)](https://github.com/drthomas246/novel_editor/releases)  
+![document](https://img.shields.io/badge/document-ja-green)
+![Commit message](https://img.shields.io/badge/Commit_message-ja-green)
+![Code comment](https://img.shields.io/badge/code_comment-ja-green)
 
 - An editor for posting “[Become a novelist](https://syosetu.com/)” made with python.
 - By managing characters, occupations, places, events, and novels separately, the novels can be easily applied.

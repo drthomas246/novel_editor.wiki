@@ -1,3 +1,5 @@
+--Version 0.6.0b  
+Allow replacement
 - Version 0.5.0b  
 Enable ascending search
 - Version 0.4.3b2  

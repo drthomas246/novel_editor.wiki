@@ -4,4 +4,4 @@
 - Copyright year: 2019-2020
 - HP: https://www.hobofoto.net/
 - E-mail: yoshihiro@yamahara.email
-- License: [MIT License](https://raw.githubusercontent.com/drthomas246/novel_editor/master/LICENSE)
+- License: [GNU GPL3 License](https://github.com/drthomas246/novel_editor/blob/master/LICENSE.md)
